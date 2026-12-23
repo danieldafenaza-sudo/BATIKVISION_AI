@@ -1,0 +1,31 @@
+{
+    "project_name": "BATIKVISION AI",
+    "model_name": "MobileNetV2",
+    "version": "1.0",
+    "image_size": [
+        128,
+        128
+    ],
+    "num_classes": 18,
+    "classes": [
+        "alas_alasan",
+        "gringsing",
+        "kawung",
+        "kawung_besar",
+        "parang_emas",
+        "parang_klithik",
+        "parang_merah",
+        "parang_rusak_krem",
+        "parang_rusak_putih",
+        "parang_sogan",
+        "parang_ungu",
+        "sawat",
+        "sawat_gelap",
+        "semen_cokelat",
+        "semen_rama",
+        "semen_sogan",
+        "sidomukti",
+        "truntum"
+    ],
+    "test_accuracy": 0.9524
+}

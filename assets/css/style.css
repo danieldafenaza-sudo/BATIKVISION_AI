@@ -62,7 +62,8 @@ html {
 #MainMenu,
 footer,
 header[data-testid="stHeader"] {
-    visibility: hidden;
+    visibility: visible !important;
+    background: transparent !important;
 }
 
 [data-testid="stAppViewContainer"] {
@@ -1328,3 +1329,40 @@ header[data-testid="stHeader"] {
         scroll-behavior: auto !important;
     }
 }
+
+/* START: SIDEBAR REOPEN CONTROL FIX */
+
+[data-testid="stSidebarCollapsedControl"] {
+    display: flex !important;
+    visibility: visible !important;
+    opacity: 1 !important;
+    pointer-events: auto !important;
+    z-index: 999999 !important;
+}
+
+[data-testid="stSidebarCollapsedControl"] button {
+    display: flex !important;
+    visibility: visible !important;
+    opacity: 1 !important;
+    pointer-events: auto !important;
+}
+
+/* END: SIDEBAR REOPEN CONTROL FIX */
+
+/* START: BATIKVISION SIDEBAR REOPEN FIX */
+
+[data-testid="stSidebarCollapsedControl"] {
+    display: flex !important;
+    visibility: visible !important;
+    opacity: 1 !important;
+    pointer-events: auto !important;
+    z-index: 999999 !important;
+}
+
+[data-testid="stSidebarCollapsedControl"] button {
+    visibility: visible !important;
+    opacity: 1 !important;
+    pointer-events: auto !important;
+}
+
+/* END: BATIKVISION SIDEBAR REOPEN FIX */
